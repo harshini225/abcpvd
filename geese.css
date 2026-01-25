@@ -1,0 +1,68 @@
+body {
+    background-color: #242038; 
+    margin: 0px; 
+}
+header {
+  font-family: 'Fauna One', sans-serif;
+  background-color: #748E54; 
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  padding: 8px;
+  margin-bottom: 8px;
+}
+h1 {
+  font-family: 'Fauna One', sans-serif;
+  line-height: 1em;
+  font-size: 2em;
+  margin-left: 1rem;
+  display: block;
+  float: left;
+  background: linear-gradient(to right, maroon 0%, #748E54 70%, #DFAEB4 12%), 
+  linear-gradient(maroon 52%, #748E54 62%, #748E54 61%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+h2 {
+    font-family: 'Fauna One', sans-serif;
+    line-height: 1.2em;
+    margin-right: 1rem;
+    font-size: 1.2em;
+    text-align: right;
+    display: block;
+    float: right;
+}
+.photos {
+  margin-left: 1rem;
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  margin: 1rem;
+  grid-gap: 1rem;
+}
+@media screen and (max-width: 40rem) {
+    .photos {
+        margin-left: 1rem;
+        display: grid;
+        grid-template-columns: auto;
+        align-items: center;
+        margin: 1rem;
+        grid-gap: 1rem;
+    }
+}
+.one {
+  width: 100%;
+  border-radius: 4%;
+}
+.scan {
+  width: 100%;
+  border-radius: 4%;
+}
+.svg-img {
+  width: 30%;
+}
+.svg-img-2 {
+  width: 50%;
+  float: right;
+}
