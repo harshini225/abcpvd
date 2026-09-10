@@ -145,6 +145,11 @@ a {
   .media-embed {
     max-width: 50;
   }
+
+  .members {
+    display: grid;
+    grid-template-columns: auto auto auto;
+  }
 }
 .past-exhibitions {
   font-family: 'Fauna One', sans-serif;
@@ -212,7 +217,6 @@ a {
   margin-bottom: 1rem;
 }
 .members {
-  display: flex;
   align-items: center;
   position: relative;
   margin-left: auto;
@@ -223,9 +227,11 @@ a {
   background-color: #242038;
   font-family: 'Fauna One', sans-serif;
   color: lightblue; 
-  padding: 0.5rem;
+  padding: 1rem;
   border-radius: 8%; 
   margin: 0.5rem;
+  align-items: center;
+  justify-content: center;
 }
 .exhibitions {
   display: flex;
