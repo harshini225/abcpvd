@@ -50,6 +50,12 @@ p {
   font-size: 1.3em;
   text-align: center;
 }
+.banner-top {
+  position: sticky;
+  /* max-height: 5%; */
+  width: 100%;
+  max-width: 100;
+}
 .footer {
   font-family: 'Fauna One', sans-serif;
   font-size: 1.2em;
@@ -96,6 +102,9 @@ a {
 }
 .header-above {
   display: none;
+}
+.sidebar-img {
+  max-width: 80%;
 }
 @media screen and (max-width: 40rem) {
   .big-container {
